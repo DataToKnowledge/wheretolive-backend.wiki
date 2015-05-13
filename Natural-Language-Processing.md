@@ -1,14 +1,14 @@
 Natural Language Processing Pipeline
 ------------------------
 
-## Text Cleaning
+## 1. Text Cleaning
 
 is a HTML cleaner which  removes markup tags and irrelevant text (i.e. words used as navigation menu, common header and footer, etc.) from HTML pages. The input HTML file will be cleaned. The relevant text is kept as input text of the following modules.
 
 - Input: html
 - Output: raw text
 
-## Tokenization and Sentence Detection
+## 2. Tokenization and Sentence Detection
 
 Splitter tool. It is used to split text into tokens
 
@@ -25,21 +25,18 @@ Output description:
 - tokentype: represents the status of the token as lower or upper case.
 - tokennorm: is the normalisation of the token.
 
-## POS tagging
+## 3. POS tagging
 
 input: tokenized text “token column”.
 
 output: pos tagged text “pos column”.
 
-## Morphological Analysis (Stemming)
+## 4. Lemmatization
 
-> Words and Transducers (Chapter 3, Speech and Language Processing)
+input: token
+output: lemma
 
-Morphological parsing is important through speech and language processing.
-It plays a central role in:
-
-1. Web search. It allows the search engine to enrich the queries inserted by a user
-2. Part-of-speech. It is focal to extract the part-of-speech in a sentence.
+## 5. Morphological Analysis (Stemming + part of speech)
 
 Generally, the word **parsing** means taking an input and producing some sort of linguistic structure for it. The goal of **morphological parsing (stemming)** is to extract the structure of a given word. Here for structure we mean to extract the *morphemes* of a given words and apply *morphological rules*.
 
@@ -67,3 +64,5 @@ Output:
 
 input: token
 output: morpheme + part of speech
+
+## 6. chunking
