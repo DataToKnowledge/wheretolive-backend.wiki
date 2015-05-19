@@ -36,3 +36,4 @@ With Kubernetes we can create our frontend. However we will investigate other or
 #Notes
 
 1. [Tutorial on how to install mesosphere](https://www.digitalocean.com/community/tutorials/how-to-configure-a-production-ready-mesosphere-cluster-on-ubuntu-14-04)
+2. [Tutorial exercises on Mesosphere](http://docs.mesosphere.com/intro-course/intro.html)
