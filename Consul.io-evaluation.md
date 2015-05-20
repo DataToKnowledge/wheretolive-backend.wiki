@@ -30,7 +30,7 @@ $ consul watch -type event -name deploy /sur/bin/deploy.sh
 In order to make consul working on docker we can use:
 
 - progrium/consul: to run consul as a service
-- registator: that can used to register docker events for consul
+- [registator](https://github.com/gliderlabs/registrator): that can used to register docker events for consul
 
 But it is better to run outside the container. 
 
