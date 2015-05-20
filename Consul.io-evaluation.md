@@ -34,5 +34,7 @@ In order to make consul working on docker we can use:
 
 But it is better to run outside the container. 
 
+# Notes
 
+1. [reference video](https://www.youtube.com/watch?v=zi89DZiWfqg)
 
