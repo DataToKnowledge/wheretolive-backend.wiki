@@ -7,7 +7,7 @@ Consul.io is a part of a global project made by [hashicorp](https://www.hashicor
 2. PACKER: a project to pack vm from a cloud to another
 3. SERF: a multi-provider network infrastructure
 3. CONSUL: a project for service discovery, configuration and orchestration
-4. TERRAFORM: 
+4. TERRAFORM: provides a common configuration to launch infrastructure. It allows to run vms via a scripting language
 5. VAULT: a project to maintain private ENV variables
 6. ATLAS: a tool to manage a cloud infrastructure
 
@@ -25,6 +25,14 @@ $ consul event deploy 6DF7FE
 $ consul watch -type event -name deploy /sur/bin/deploy.sh
 ```
 3- Exec: to execute any shell command to all the datacenter
+
+## Consul and Terraform + Docker
+In order to make consul working on docker we can use:
+
+- progrium/consul: to run consul as a service
+- registator: that can used to register docker events for consul
+
+But it is better to run outside the container. 
 
 
 
