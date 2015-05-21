@@ -33,3 +33,6 @@ Nodes: 3
   └ Reserved CPUs: 0 / 2
   └ Reserved Memory: 0 B / 7.148 GiB
 ```
+
+More Details are available at the private repo of the team.
+
